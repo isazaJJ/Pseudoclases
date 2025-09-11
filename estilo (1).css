@@ -3,6 +3,15 @@
     padding: 0;
     box-sizing: border-box;
 }
+:root{
+    --color-principal: #32454c;
+}
+h1 {
+    font-size:7px  ;
+    text-align: left;
+  color: var(--color-principal);
+}
+
 body{
     background:url(https://img.freepik.com/vector-gratis/fondo-negro-lineas-onduladas_52683-76524.jpg?semt=ais_hybrid&w=740&q=80) ;
       background-size: 100%;
@@ -51,9 +60,12 @@ form {
 margin: 0 auto;
 margin-top: 50px;
 width: 600px;
-background-color: rgb(76, 105, 131);
-color: #fff;
+background-color: rgb(255, 255, 255);
+color: #000000;
+ border-radius: 4px;
+ padding: 15 15 15px;
 }
+
 
 /*centrado de formulario*/
 div.form-group > label,
@@ -66,14 +78,26 @@ div.form-group > input{
 .form-group{
     position: relative;
 }
+
+#gereno.form-group{
+  text-align: left;
+  
+    
+} 
 input{  
     padding: 6px 3px;   
     width: 90%;
 
 }
+
+#genero input{
+
+   padding-right: 1000px; 
+
+}
 div.form-group:first-child{
     padding-top: 20px;
-    color: rgb(215, 132, 6);
+    color: rgb(6, 131, 215);
     
 }
 
@@ -93,10 +117,10 @@ div.form-group:first-child{
     border: 1px solid #ccc;
     text-align: center; 
 }
-
+/*cambio de color de fondo del formulario si el checkbox esta seleccionado*/
 form:has(#datos:checked){
-    background-color: rgba(4, 42, 4, 0.721);
-}
+    background-color: rgb(125, 255, 125);
+}   
 
 #datos{
     margin-top: 15px;
@@ -118,18 +142,30 @@ input[type="email"] {
 }
 /*Diseña un formulario donde el campo activo (:focus) cambie de borde. */
 input:focus{
-  border: 2px solid #007BFF; 
+  border: 1px solid #007BFF; 
   outline: none;
-  color: #e60404;
+  color: #181818;
   background-color: #f0f8ff; 
-  border-radius: 12px;
+  border-radius: 2px;
 }
 /* Estiliza únicamente los elementos únicos de su tipo con :only-of-type. */
 label:only-of-type{
- background-color: #97e5c2;
-  border: 2px solid #363937;
-  border-radius: 15px;
+ background-color: #d9dbda89;
+  border: 2px solid #f0eeee11;
+  border-radius: 2px;
   padding: 4px;
   margin: 4px;
    text-align: left; 
 }
+/*Aplica estilo solo al primer párrafo de una sección con :first-of-type. */
+section p:first-of-type{
+    font-size: 45px;
+    font-weight: bold;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding-bottom: 5px;
+    color: rgb(0, 0, 0);
+    background-color: #5c38382b;
+    border-radius: 12px;
+}
+

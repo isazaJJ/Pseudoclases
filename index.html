@@ -16,7 +16,13 @@
  <form action="">
  <div>|
     <div class="form-group">
-            <label for="nombre">nombre</label>
+        <!-- TITULOS -->
+ <section class="title">
+            <p>Formulario de induccion</p>
+            <p>(Tratamiento de datos privados) </p>
+  </section>          
+  
+         <label for="nombre">Nombre</label>
             <input type="text" id="nombre" required>
     </div>
     <div class="form-group">
@@ -32,10 +38,22 @@
         <label for="email"> Correo electronico </label>
         <input type="email" id="email" required>
     </div>
+     <div class="form-group" id="genero">
+         <p> ¿Con que genero se identifica?</p>
+         <label for="masculino"> masculino</label>
+         <input type="radio" id="masculino" name="genero" value="m">
+         <br>
+        <label for="femenino">femenino</label>
+        <input type="radio" id="femenino" name="genero" value="f">
+</div>
     <div class="form-group">
-        <label for="datos"> ¿confirma el envio de sus datos?</label>
+        <label for="datos"> ¿Confirma el envio de sus datos?</label>
         <input type="checkbox" id="datos">
 </div>
+
+<h1>
+    <p>*El tratamiento de datos es el conjunto de operaciones y procedimientos técnicos que se aplican a los datos personales, como recolección, almacenamiento, uso, análisis y modificación, con el objetivo de transformar información bruta en una forma útil para la toma de decisiones y la consecución de fines específicos. Este proceso debe realizarse conforme a lo establecido en la legislación vigente, como la Ley 1581 de 2012 en Colombia, que regula la protección de datos personales y garantiza derechos como el acceso, la actualización y la rectificación de la información.* </p>
+  </h1>
 <div class="target">
     <button>joda vale</button>
     </div>
